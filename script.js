@@ -6,8 +6,19 @@ document.getElementById("theme-btn").addEventListener("click" , function(){
           for (let i = 0; i < 6 ; i++) {
             const number =  numbers[Math.floor(Math.random() * 16)];
             bgColor += number
-            console.log(number)
-          }
+          } 
        fullBgColor.style.backgroundColor =bgColor
 })  
- 
+/**button daynamic */
+document.getElementById('btn-compled').addEventListener("click", function(){
+    document.getElementById('btn-compled').style.backgroundColor = "red";
+    const mainNumber = document.getElementById("main-number").innerText;
+    
+    const headerNmuber = document.getElementById("header-number").innerText;
+         const sum = 0;
+      for (let i = 0; i < 6; i++) {
+        
+        
+      }
+    console.log(sum)
+})
