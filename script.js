@@ -59,7 +59,14 @@ and ensure onClick works properly <span class="text-sm">21 March 2025 </span>  <
 
 document.getElementById('clear-history').addEventListener("click" ,  function(){
    document.getElementById("comment").classList.add("hidden")
-})
+});
+
+
+
+document.getElementById("texts-btn").addEventListener("click" , function(){
+  window.location.href = "./text.html"
+  console.log("back btn")
+});
 
 
 
